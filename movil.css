@@ -1,0 +1,175 @@
+@media (max-width: 480px) {
+    .btn_menu {
+        display: block;
+    }
+
+    .contenedor_encabezado {
+        flex-wrap: wrap;
+        position: relative;
+    }
+
+    .menu_navegacion {
+        display: none;
+        width: 100%;
+        background-color: var(--rojo);
+        margin-top: 15px;
+    }
+
+    .menu_navegacion ul {
+        flex-direction: column;
+        width: 100%;
+        gap: 0;
+        padding: 5px 0;
+    }
+
+    .menu_navegacion li {
+        width: 100%;
+        border-bottom: 1px dotted rgba(255, 255, 255, 0.7);
+    }
+
+    .menu_navegacion li:last-child {
+        border-bottom: none;
+    }
+
+    .menu_navegacion a {
+        display: block;
+        padding: 12px 20px;
+        color: var(--blanco);
+        font-size: 14px;
+    }
+
+    .menu_navegacion a:hover {
+        background-color: rgba(0, 0, 0, 0.1);
+        color: var(--blanco);
+    }
+
+    /* seccion slider */
+    .slider_contenedor {
+        justify-content: center;
+        align-items: center;
+    }
+
+    .slider_contenedor {
+        background-color: rgba(255, 64, 74, 0.594);
+        text-align: center;
+        width: 85%;
+        max-width: 320px;
+        padding: 25px 20px;
+        border-radius: 0;
+        top: 15%;
+        right: 14%;
+    }
+
+    .rslides img {
+        height: 300px;
+    }
+
+    .slider_titulo {
+        color: var(--blanco);
+        font-weight: var(--regular);
+    }
+
+    .slider_contenedor p {
+        display: none;
+    }
+
+    .slider_descripcion {
+        display: none;
+    }
+
+    /* seccion servicios */
+    .titulo_servicios_1 {
+        display: none;
+    }
+
+    .titulo_servicios_2 {
+        display: block;
+        color: var(--rojo);
+    }
+
+    .linea_titulo {
+        display: block;
+        border: 2px var(--negro) solid;
+        width: 15%;
+        margin: 20px auto;
+
+    }
+
+    .contenedor_servicios {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .tarjeta_servicio {
+        width: 60%;
+        border: 2px var(--borde) solid;
+        box-shadow: 0px 0px 10px var(--borde);
+    }
+
+    /* seccion galeria */
+
+    .seccion_galeria {
+        padding: 40px 0;
+        flex-direction: column-reverse;
+    }
+
+    .galeria_fotos {
+        width: 90%;
+    }
+
+    .galeria_texto {
+        width: 90%;
+    }
+
+    .galeria_descripcion {
+        width: 100%;
+    }
+
+    .galeria_fotos a {
+        width: 100%;
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+    .galeria_fotos img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* seccion footer */
+
+    .seccion_footer {
+        margin-top: 20px;
+        justify-content: center;
+        /* border: 5px var(--rojo) solid; */
+    }
+
+    .linea {
+        display: none;
+    }
+
+    .copyright {
+        display: none;
+    }
+
+    .redes_sociales {
+        margin: auto;
+    }
+
+    .icono_social {
+        width: 40px;
+        height: 40px;
+        font-size: 22px;
+    }
+
+    /* Modal*/
+    .contenido_contenedor {
+        padding: 15px;
+        width: 95%;
+    }
+
+    .contenido_contenedor h2 {
+        font-size: 18px;
+    }
+}

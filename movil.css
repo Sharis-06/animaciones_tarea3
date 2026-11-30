@@ -44,21 +44,19 @@
     }
 
     /* seccion slider */
-    .slider_contenedor {
-        justify-content: center;
-        align-items: center;
-    }
 
     .slider_contenedor {
         background-color: rgba(255, 64, 74, 0.594);
         text-align: center;
-        width: 70% ;
+        width: 70%;
         max-width: 320px;
         padding: 25px 20px;
         border-radius: 0;
         top: 15%;
-        right: 14%;
-        border: 5px black solid;
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+        /* border: 5px black solid; */
     }
 
     .rslides img {

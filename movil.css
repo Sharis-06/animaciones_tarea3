@@ -50,6 +50,7 @@
         text-align: center;
         width: 70%;
         max-width: 320px;
+        max-height: 200px;
         padding: 25px 20px;
         border-radius: 0;
         top: 15%;
@@ -60,12 +61,13 @@
     }
 
     .rslides img {
-        height: 300px;
+        max-height: 300px;
     }
 
     .slider_titulo {
         color: var(--blanco);
         font-weight: var(--regular);
+        font-size: 40px;
     }
 
     .slider_contenedor p {
